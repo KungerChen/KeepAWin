@@ -1,0 +1,1298 @@
+{
+  "categories": {
+    "工作事业": [
+      "项目推进",
+      "职业发展"
+    ],
+    "学习成长": [
+      "考试学习",
+      "阅读"
+    ],
+    "健康运动": [
+      "运动",
+      "健康管理"
+    ],
+    "人际关系": [
+      "家庭",
+      "朋友"
+    ],
+    "财务管理": [
+      "储蓄",
+      "消费"
+    ],
+    "兴趣创造": [
+      "创作",
+      "个人项目"
+    ],
+    "生活改善": [
+      "家务",
+      "居住"
+    ],
+    "自我成长": [
+      "习惯",
+      "反思"
+    ]
+  },
+  "tags": [
+    "项目交付",
+    "工作汇报",
+    "职业规划",
+    "面试",
+    "备考",
+    "刷题",
+    "阅读",
+    "读书笔记",
+    "跑步",
+    "游泳",
+    "健身",
+    "体检",
+    "睡眠",
+    "陪伴",
+    "家庭聚餐",
+    "朋友聚会",
+    "存款",
+    "储蓄",
+    "记账",
+    "预算",
+    "绘画",
+    "写作",
+    "摄影",
+    "个人开发",
+    "手工",
+    "家务",
+    "整理",
+    "维修",
+    "绿植",
+    "早起",
+    "冥想",
+    "反思",
+    "情绪管理"
+  ],
+  "source": "DSH / OpenCode Go / DeepSeek V4.1 Flash Max · synthetic",
+  "batches": {
+    "1": "531048a26a742147a8bf22dc8faad2068d2ce9fa575b1fd84de1982186ed5b3b",
+    "2": "2215c87869965072a414ac5a1a98cccfab5670531c1a166c8c7976accb512c2a",
+    "3": "e94e54d919c0d6abbe12c361e732f551f497a4f886388cf87844aa28c1c12955",
+    "4": "fec2c9b0fda0218eedb25687203b00ecfaf7054d7b5276e610b25b7af3430675"
+  },
+  "cases": [
+    {
+      "text": "完成季度项目工作汇报，并提交全部项目交付材料。",
+      "category": "工作事业",
+      "subcategory": "项目推进",
+      "tags": [
+        "项目交付",
+        "工作汇报"
+      ],
+      "status": "已完成",
+      "id": "K001",
+      "group": "项目推进",
+      "split": "holdout"
+    },
+    {
+      "text": "核对项目交付清单，补齐缺失文档并完成归档。",
+      "category": "工作事业",
+      "subcategory": "项目推进",
+      "tags": [
+        "项目交付"
+      ],
+      "status": "已完成",
+      "id": "K002",
+      "group": "项目推进",
+      "split": "holdout"
+    },
+    {
+      "text": "梳理未来三年的职业规划，列出目标岗位和所需技能。",
+      "category": "工作事业",
+      "subcategory": "职业发展",
+      "tags": [
+        "职业规划"
+      ],
+      "status": "已完成",
+      "id": "K003",
+      "group": "职业发展",
+      "split": "debug"
+    },
+    {
+      "text": "计划明天进行面试模拟演练，目前只整理出问题提纲。",
+      "category": "工作事业",
+      "subcategory": "职业发展",
+      "tags": [
+        "面试"
+      ],
+      "status": "计划",
+      "id": "K004",
+      "group": "职业发展",
+      "split": "debug"
+    },
+    {
+      "text": "完成一套备考模拟卷，逐题订正并整理成错题清单。",
+      "category": "学习成长",
+      "subcategory": "考试学习",
+      "tags": [
+        "备考"
+      ],
+      "status": "已完成",
+      "id": "K005",
+      "group": "考试学习",
+      "split": "debug"
+    },
+    {
+      "text": "完成一本方法类书籍的阅读，并写完读书笔记。",
+      "category": "学习成长",
+      "subcategory": "阅读",
+      "tags": [
+        "阅读",
+        "读书笔记"
+      ],
+      "status": "已完成",
+      "id": "K006",
+      "group": "阅读",
+      "split": "holdout"
+    },
+    {
+      "text": "按计划完成本周刷题任务，共做完八十道练习题。",
+      "category": "学习成长",
+      "subcategory": "考试学习",
+      "tags": [
+        "刷题"
+      ],
+      "status": "已完成",
+      "id": "K007",
+      "group": "考试学习",
+      "split": "debug"
+    },
+    {
+      "text": "傍晚完成五公里跑步，配速比上周略有提升。",
+      "category": "健康运动",
+      "subcategory": "运动",
+      "tags": [
+        "跑步"
+      ],
+      "status": "已完成",
+      "id": "K008",
+      "group": "运动",
+      "split": "holdout"
+    },
+    {
+      "text": "体检套餐已经预约，具体时间还需确认。",
+      "category": "健康运动",
+      "subcategory": "健康管理",
+      "tags": [
+        "体检"
+      ],
+      "status": "待确认",
+      "id": "K009",
+      "group": "健康管理",
+      "split": "holdout"
+    },
+    {
+      "text": "按训练计划完成四十分钟游泳，记录了圈数和用时。",
+      "category": "健康运动",
+      "subcategory": "运动",
+      "tags": [
+        "游泳"
+      ],
+      "status": "已完成",
+      "id": "K010",
+      "group": "运动",
+      "split": "holdout"
+    },
+    {
+      "text": "周末回家陪伴父母，一起家庭聚餐，聊了近期生活情况。",
+      "category": "人际关系",
+      "subcategory": "家庭",
+      "tags": [
+        "陪伴",
+        "家庭聚餐"
+      ],
+      "status": "已完成",
+      "id": "K011",
+      "group": "家庭",
+      "split": "debug"
+    },
+    {
+      "text": "计划周末组织家庭聚餐，菜单已列好但食材尚未采购。",
+      "category": "人际关系",
+      "subcategory": "家庭",
+      "tags": [
+        "家庭聚餐"
+      ],
+      "status": "计划",
+      "id": "K012",
+      "group": "家庭",
+      "split": "debug"
+    },
+    {
+      "text": "参加朋友聚会，给即将搬家的一位朋友带了小礼物。",
+      "category": "人际关系",
+      "subcategory": "朋友",
+      "tags": [
+        "朋友聚会"
+      ],
+      "status": "已完成",
+      "id": "K013",
+      "group": "朋友",
+      "split": "holdout"
+    },
+    {
+      "text": "设置每月自动转账，固定金额已转入储蓄账户。",
+      "category": "财务管理",
+      "subcategory": "储蓄",
+      "tags": [
+        "储蓄"
+      ],
+      "status": "已完成",
+      "id": "K014",
+      "group": "储蓄",
+      "split": "holdout"
+    },
+    {
+      "text": "用记账软件记录本月全部支出，并制定下月预算。",
+      "category": "财务管理",
+      "subcategory": "消费",
+      "tags": [
+        "记账",
+        "预算"
+      ],
+      "status": "已完成",
+      "id": "K015",
+      "group": "消费",
+      "split": "holdout"
+    },
+    {
+      "text": "计划下月开始执行每月存款目标，先尝试固定存入一笔。",
+      "category": "财务管理",
+      "subcategory": "储蓄",
+      "tags": [
+        "存款"
+      ],
+      "status": "计划",
+      "id": "K016",
+      "group": "储蓄",
+      "split": "holdout"
+    },
+    {
+      "text": "完成一幅水彩绘画，装裱后作为生日礼物送给朋友。",
+      "category": "兴趣创造",
+      "subcategory": "创作",
+      "tags": [
+        "绘画"
+      ],
+      "status": "已完成",
+      "id": "K017",
+      "group": "创作",
+      "split": "debug"
+    },
+    {
+      "text": "完成短篇故事的写作初稿，计划再修改一遍后定稿。",
+      "category": "兴趣创造",
+      "subcategory": "创作",
+      "tags": [
+        "写作"
+      ],
+      "status": "部分完成",
+      "id": "K018",
+      "group": "创作",
+      "split": "debug"
+    },
+    {
+      "text": "周末完成个人开发的小工具，用于整理本地文件。",
+      "category": "兴趣创造",
+      "subcategory": "个人项目",
+      "tags": [
+        "个人开发"
+      ],
+      "status": "已完成",
+      "id": "K019",
+      "group": "个人项目",
+      "split": "holdout"
+    },
+    {
+      "text": "整理衣柜，将换季衣物分类收纳，并清出一批闲置。",
+      "category": "生活改善",
+      "subcategory": "家务",
+      "tags": [
+        "整理"
+      ],
+      "status": "已完成",
+      "id": "K020",
+      "group": "家务",
+      "split": "holdout"
+    },
+    {
+      "text": "完成餐椅维修，重新拧紧松动的螺丝并做了加固。",
+      "category": "生活改善",
+      "subcategory": "居住",
+      "tags": [
+        "维修"
+      ],
+      "status": "已完成",
+      "id": "K021",
+      "group": "居住",
+      "split": "holdout"
+    },
+    {
+      "text": "计划周末做一次全屋家务，重点清理阳台和厨房。",
+      "category": "生活改善",
+      "subcategory": "家务",
+      "tags": [
+        "家务"
+      ],
+      "status": "计划",
+      "id": "K022",
+      "group": "家务",
+      "split": "holdout"
+    },
+    {
+      "text": "连续七天早起，并记录每天起床后的精神状态。",
+      "category": "自我成长",
+      "subcategory": "习惯",
+      "tags": [
+        "早起"
+      ],
+      "status": "已完成",
+      "id": "K023",
+      "group": "习惯",
+      "split": "holdout"
+    },
+    {
+      "text": "完成本周反思日志，写下三件自己做得较好的小事。",
+      "category": "自我成长",
+      "subcategory": "反思",
+      "tags": [
+        "反思"
+      ],
+      "status": "已完成",
+      "id": "K024",
+      "group": "反思",
+      "split": "holdout"
+    },
+    {
+      "text": "睡前坚持冥想十分钟，连续五天，睡眠质量有所改善。",
+      "category": "自我成长",
+      "subcategory": "习惯",
+      "tags": [
+        "冥想"
+      ],
+      "status": "已完成",
+      "id": "K025",
+      "group": "习惯",
+      "split": "holdout"
+    },
+    {
+      "text": "用两周拆分需求并逐项联调，没有压缩测试窗口，最终完成项目交付并通过内部评审。",
+      "category": "工作事业",
+      "subcategory": "项目推进",
+      "tags": [
+        "项目交付"
+      ],
+      "status": "已完成",
+      "id": "K026",
+      "group": "项目推进",
+      "split": "holdout"
+    },
+    {
+      "text": "分三批完成上线并整理项目交付文档，客户验收时间尚未确定，内部复盘改到下周。",
+      "category": "工作事业",
+      "subcategory": "项目推进",
+      "tags": [
+        "项目交付"
+      ],
+      "status": "待确认",
+      "id": "K027",
+      "group": "项目推进",
+      "split": "holdout"
+    },
+    {
+      "text": "花两周梳理成果、更新简历并做了一次模拟面试，职业规划仍未定稿，暂不投递。",
+      "category": "工作事业",
+      "subcategory": "职业发展",
+      "tags": [
+        "面试",
+        "职业规划"
+      ],
+      "status": "部分完成",
+      "id": "K028",
+      "group": "职业发展",
+      "split": "debug"
+    },
+    {
+      "text": "与主管沟通后准备重写职业规划，把年度目标拆成季度里程碑，计划下周开始，目前只整理了素材。",
+      "category": "工作事业",
+      "subcategory": "职业发展",
+      "tags": [
+        "职业规划"
+      ],
+      "status": "计划",
+      "id": "K029",
+      "group": "职业发展",
+      "split": "debug"
+    },
+    {
+      "text": "按章节制定备考计划，连续十天刷题并整理错题，模拟卷从六十分提到八十分，正式考试还没开始。",
+      "category": "学习成长",
+      "subcategory": "考试学习",
+      "tags": [
+        "备考",
+        "刷题"
+      ],
+      "status": "部分完成",
+      "id": "K030",
+      "group": "考试学习",
+      "split": "debug"
+    },
+    {
+      "text": "报名线上课程后按顺序通读讲义，第二周起每天刷题二十道，没有跳过任何章节，最终通过结课测验。",
+      "category": "学习成长",
+      "subcategory": "考试学习",
+      "tags": [
+        "刷题"
+      ],
+      "status": "已完成",
+      "id": "K031",
+      "group": "考试学习",
+      "split": "debug"
+    },
+    {
+      "text": "选好一本方法论书籍并列出阅读清单，计划下周起每天读二十页，目前还没有开始读。",
+      "category": "学习成长",
+      "subcategory": "阅读",
+      "tags": [
+        "阅读"
+      ],
+      "status": "计划",
+      "id": "K032",
+      "group": "阅读",
+      "split": "holdout"
+    },
+    {
+      "text": "隔天跑步五公里，连续三周后膝盖不适，暂停跑步改为游泳，本周只恢复两次训练。",
+      "category": "健康运动",
+      "subcategory": "运动",
+      "tags": [
+        "跑步",
+        "游泳"
+      ],
+      "status": "部分完成",
+      "id": "K033",
+      "group": "运动",
+      "split": "holdout"
+    },
+    {
+      "text": "原计划每天健身一小时，实际改成每周三次力量训练，坚持一个月没有中断，体测数据略有提升。",
+      "category": "健康运动",
+      "subcategory": "运动",
+      "tags": [
+        "健身"
+      ],
+      "status": "已完成",
+      "id": "K034",
+      "group": "运动",
+      "split": "holdout"
+    },
+    {
+      "text": "预约了下周的体检，打算按报告调整睡眠和饮食，目前只填完预约信息，检查还没做。",
+      "category": "健康运动",
+      "subcategory": "健康管理",
+      "tags": [
+        "体检",
+        "睡眠"
+      ],
+      "status": "计划",
+      "id": "K035",
+      "group": "健康管理",
+      "split": "holdout"
+    },
+    {
+      "text": "周末回家陪父母做饭，饭后一起整理旧照片，没有像往常那样各看手机，陪伴时间多了两小时。",
+      "category": "人际关系",
+      "subcategory": "家庭",
+      "tags": [
+        "陪伴"
+      ],
+      "status": "已完成",
+      "id": "K036",
+      "group": "家庭",
+      "split": "debug"
+    },
+    {
+      "text": "提前一周协调时间，组织家庭聚餐并接送长辈，原定的饭店改成在家做，饭后留出陪伴时间。",
+      "category": "人际关系",
+      "subcategory": "家庭",
+      "tags": [
+        "家庭聚餐",
+        "陪伴"
+      ],
+      "status": "已完成",
+      "id": "K037",
+      "group": "家庭",
+      "split": "debug"
+    },
+    {
+      "text": "朋友聚会临时改到线上，我负责建群和统计人数，最终六人到场，费用分摊方案待确认。",
+      "category": "人际关系",
+      "subcategory": "朋友",
+      "tags": [
+        "朋友聚会"
+      ],
+      "status": "待确认",
+      "id": "K038",
+      "group": "朋友",
+      "split": "holdout"
+    },
+    {
+      "text": "每月工资到账先转出固定比例做存款，连续半年没有动用，年底核对时储蓄额比目标多一成。",
+      "category": "财务管理",
+      "subcategory": "储蓄",
+      "tags": [
+        "存款",
+        "储蓄"
+      ],
+      "status": "已完成",
+      "id": "K039",
+      "group": "储蓄",
+      "split": "holdout"
+    },
+    {
+      "text": "原本打算年底一次性储蓄，后来改为每周自动转账，三个月后存款达到计划的一半。",
+      "category": "财务管理",
+      "subcategory": "储蓄",
+      "tags": [
+        "储蓄",
+        "存款"
+      ],
+      "status": "部分完成",
+      "id": "K040",
+      "group": "储蓄",
+      "split": "holdout"
+    },
+    {
+      "text": "连续四周记录每笔支出并做预算，取消了两次非必要网购，月底记账显示餐饮仍然超支。",
+      "category": "财务管理",
+      "subcategory": "消费",
+      "tags": [
+        "预算",
+        "记账"
+      ],
+      "status": "部分完成",
+      "id": "K041",
+      "group": "消费",
+      "split": "holdout"
+    },
+    {
+      "text": "用三个晚上完成一篇短篇小说的写作初稿，先列提纲再逐段修改，暂不投稿，只发给两位朋友试读。",
+      "category": "兴趣创造",
+      "subcategory": "创作",
+      "tags": [
+        "写作"
+      ],
+      "status": "部分完成",
+      "id": "K042",
+      "group": "创作",
+      "split": "debug"
+    },
+    {
+      "text": "临摹一组静物绘画，第一天只打稿不上色，第二天调整明暗关系，第三天才完成整体上色。",
+      "category": "兴趣创造",
+      "subcategory": "创作",
+      "tags": [
+        "绘画"
+      ],
+      "status": "已完成",
+      "id": "K043",
+      "group": "创作",
+      "split": "debug"
+    },
+    {
+      "text": "业余时间做个人开发，先写需求再搭原型，连续两周每晚推进一小时，目前只完成登录模块，尚未开源。",
+      "category": "兴趣创造",
+      "subcategory": "个人项目",
+      "tags": [
+        "个人开发"
+      ],
+      "status": "部分完成",
+      "id": "K044",
+      "group": "个人项目",
+      "split": "holdout"
+    },
+    {
+      "text": "周六上午集中做家务，先收纳厨房再擦窗户，下午洗衣拖地，晚上把垃圾按时扔掉。",
+      "category": "生活改善",
+      "subcategory": "家务",
+      "tags": [
+        "家务"
+      ],
+      "status": "已完成",
+      "id": "K045",
+      "group": "家务",
+      "split": "holdout"
+    },
+    {
+      "text": "原计划请保洁，后来自己动手做家务，分两天清理厨房和卫生间，客厅留到下周再收拾。",
+      "category": "生活改善",
+      "subcategory": "家务",
+      "tags": [
+        "家务"
+      ],
+      "status": "部分完成",
+      "id": "K046",
+      "group": "家务",
+      "split": "holdout"
+    },
+    {
+      "text": "联系师傅维修漏水龙头，先在群里比价再约上门时间，当天修好，墙面受潮处仍待补漆。",
+      "category": "生活改善",
+      "subcategory": "居住",
+      "tags": [
+        "维修"
+      ],
+      "status": "部分完成",
+      "id": "K047",
+      "group": "居住",
+      "split": "holdout"
+    },
+    {
+      "text": "坚持早起二十一天，前一晚定好闹钟并减少刷手机，周末也没有例外，作息逐渐固定。",
+      "category": "自我成长",
+      "subcategory": "习惯",
+      "tags": [
+        "早起"
+      ],
+      "status": "已完成",
+      "id": "K048",
+      "group": "习惯",
+      "split": "holdout"
+    },
+    {
+      "text": "原打算每天冥想二十分钟，实际改成晨起十分钟，连续两周记录感受，中途只断过一天。",
+      "category": "自我成长",
+      "subcategory": "习惯",
+      "tags": [
+        "冥想"
+      ],
+      "status": "部分完成",
+      "id": "K049",
+      "group": "习惯",
+      "split": "holdout"
+    },
+    {
+      "text": "每周写一次反思日志，先做情绪管理再分析原因，取消睡前复盘，改到午休前完成。",
+      "category": "自我成长",
+      "subcategory": "反思",
+      "tags": [
+        "反思",
+        "情绪管理"
+      ],
+      "status": "已完成",
+      "id": "K050",
+      "group": "反思",
+      "split": "holdout"
+    },
+    {
+      "text": "熬到晚上九点，终于把季度项目交付的验收材料整理完，发给对接同事时松了口气。",
+      "category": "工作事业",
+      "subcategory": "项目推进",
+      "tags": [
+        "项目交付"
+      ],
+      "status": "已完成",
+      "id": "K051",
+      "group": "项目推进",
+      "split": "holdout"
+    },
+    {
+      "text": "上周那场面试说这周给答复，到今天还没动静，结果到底怎么样只能再等等。",
+      "category": "工作事业",
+      "subcategory": "职业发展",
+      "tags": [
+        "面试"
+      ],
+      "status": "待确认",
+      "id": "K052",
+      "group": "职业发展",
+      "split": "debug"
+    },
+    {
+      "text": "明早要交工作汇报的材料，今晚只搭好大纲，数据那页还空着。",
+      "category": "工作事业",
+      "subcategory": "项目推进",
+      "tags": [
+        "工作汇报"
+      ],
+      "status": "部分完成",
+      "id": "K053",
+      "group": "项目推进",
+      "split": "holdout"
+    },
+    {
+      "text": "连着三晚备考会计初级，今晚把错题又过了一遍，还剩两章没看完，有点着急。",
+      "category": "学习成长",
+      "subcategory": "考试学习",
+      "tags": [
+        "备考"
+      ],
+      "status": "部分完成",
+      "id": "K054",
+      "group": "考试学习",
+      "split": "debug"
+    },
+    {
+      "text": "睡前把小说的最后三十页读完，顺手写了两页读书笔记，合上书时有点舍不得。",
+      "category": "学习成长",
+      "subcategory": "阅读",
+      "tags": [
+        "读书笔记"
+      ],
+      "status": "已完成",
+      "id": "K055",
+      "group": "阅读",
+      "split": "holdout"
+    },
+    {
+      "text": "计划明天开始每天阅读半小时，书已经放在床头，今晚先早点睡。",
+      "category": "学习成长",
+      "subcategory": "阅读",
+      "tags": [
+        "阅读"
+      ],
+      "status": "计划",
+      "id": "K056",
+      "group": "阅读",
+      "split": "holdout"
+    },
+    {
+      "text": "傍晚沿河边跑步四公里，配速比上周慢了些，跑完出了一身汗，心情很好。",
+      "category": "健康运动",
+      "subcategory": "运动",
+      "tags": [
+        "跑步"
+      ],
+      "status": "已完成",
+      "id": "K057",
+      "group": "运动",
+      "split": "holdout"
+    },
+    {
+      "text": "最近睡眠不好，去做了体检，报告说一项指标偏高，复查还没预约。",
+      "category": "健康运动",
+      "subcategory": "健康管理",
+      "tags": [
+        "体检",
+        "睡眠"
+      ],
+      "status": "部分完成",
+      "id": "K058",
+      "group": "健康管理",
+      "split": "holdout"
+    },
+    {
+      "text": "和同事约好明天下班后去健身，今晚先把运动鞋和换洗衣服塞进包里。",
+      "category": "健康运动",
+      "subcategory": "运动",
+      "tags": [
+        "健身"
+      ],
+      "status": "计划",
+      "id": "K059",
+      "group": "运动",
+      "split": "holdout"
+    },
+    {
+      "text": "周日回家陪伴爸妈，一起包了饺子，听他们讲了不少小时候的事，走时有点不舍。",
+      "category": "人际关系",
+      "subcategory": "家庭",
+      "tags": [
+        "陪伴"
+      ],
+      "status": "已完成",
+      "id": "K060",
+      "group": "家庭",
+      "split": "debug"
+    },
+    {
+      "text": "周末全家去楼下小馆家庭聚餐，姑姑带来自己做的点心，一桌人吃到很晚。",
+      "category": "人际关系",
+      "subcategory": "家庭",
+      "tags": [
+        "家庭聚餐"
+      ],
+      "status": "已完成",
+      "id": "K061",
+      "group": "家庭",
+      "split": "debug"
+    },
+    {
+      "text": "约好下周和朋友聚会，今天先把时间和地点定下来，吃什么等见面再说。",
+      "category": "人际关系",
+      "subcategory": "朋友",
+      "tags": [
+        "朋友聚会"
+      ],
+      "status": "计划",
+      "id": "K062",
+      "group": "朋友",
+      "split": "holdout"
+    },
+    {
+      "text": "周六下午参加朋友聚会，一群人在江边慢慢走，聊到天黑才散，回家路上还在笑。",
+      "category": "人际关系",
+      "subcategory": "朋友",
+      "tags": [
+        "朋友聚会"
+      ],
+      "status": "已完成",
+      "id": "K063",
+      "group": "朋友",
+      "split": "holdout"
+    },
+    {
+      "text": "工资到账后先转了两千到存款账户，剩下的才敢安排这个月的开销。",
+      "category": "财务管理",
+      "subcategory": "储蓄",
+      "tags": [
+        "存款"
+      ],
+      "status": "已完成",
+      "id": "K064",
+      "group": "储蓄",
+      "split": "holdout"
+    },
+    {
+      "text": "周末去超市前列了一份预算清单，最后只多拿了一袋水果，还算克制。",
+      "category": "财务管理",
+      "subcategory": "消费",
+      "tags": [
+        "预算"
+      ],
+      "status": "已完成",
+      "id": "K065",
+      "group": "消费",
+      "split": "holdout"
+    },
+    {
+      "text": "计划从这个月起每月固定储蓄一千五，第一笔等发工资那天转进去。",
+      "category": "财务管理",
+      "subcategory": "储蓄",
+      "tags": [
+        "储蓄"
+      ],
+      "status": "计划",
+      "id": "K066",
+      "group": "储蓄",
+      "split": "holdout"
+    },
+    {
+      "text": "晚上完成一幅水彩绘画，颜色调得有点灰，自己看久了倒觉得挺舒服。",
+      "category": "兴趣创造",
+      "subcategory": "创作",
+      "tags": [
+        "绘画"
+      ],
+      "status": "已完成",
+      "id": "K067",
+      "group": "创作",
+      "split": "debug"
+    },
+    {
+      "text": "跟着视频做手工布艺杯垫，缝好两只，第三只的边还没收，手指有点酸。",
+      "category": "兴趣创造",
+      "subcategory": "创作",
+      "tags": [
+        "手工"
+      ],
+      "status": "部分完成",
+      "id": "K068",
+      "group": "创作",
+      "split": "debug"
+    },
+    {
+      "text": "个人开发的记账小工具做了一半，登录页面能用了，统计功能还空着。",
+      "category": "兴趣创造",
+      "subcategory": "个人项目",
+      "tags": [
+        "个人开发"
+      ],
+      "status": "部分完成",
+      "id": "K069",
+      "group": "个人项目",
+      "split": "holdout"
+    },
+    {
+      "text": "今天做了一轮厨房家务，从上到下擦了一遍，扔掉三袋过期调料，累得不想动。",
+      "category": "生活改善",
+      "subcategory": "家务",
+      "tags": [
+        "家务"
+      ],
+      "status": "已完成",
+      "id": "K070",
+      "group": "家务",
+      "split": "holdout"
+    },
+    {
+      "text": "阳台两盆绿植叶子发黄，换好土了，第三盆还没动，心里盼着它们缓过来。",
+      "category": "生活改善",
+      "subcategory": "居住",
+      "tags": [
+        "绿植"
+      ],
+      "status": "部分完成",
+      "id": "K071",
+      "group": "居住",
+      "split": "holdout"
+    },
+    {
+      "text": "计划明天请师傅来维修漏水的龙头，今晚先拿个盆在下面接着。",
+      "category": "生活改善",
+      "subcategory": "居住",
+      "tags": [
+        "维修"
+      ],
+      "status": "计划",
+      "id": "K072",
+      "group": "居住",
+      "split": "holdout"
+    },
+    {
+      "text": "连续第七天早起，虽然睡眠只有六小时，六点半还是下楼走了一圈，回来慢慢做早饭。",
+      "category": "自我成长",
+      "subcategory": "习惯",
+      "tags": [
+        "早起",
+        "睡眠"
+      ],
+      "status": "已完成",
+      "id": "K073",
+      "group": "习惯",
+      "split": "holdout"
+    },
+    {
+      "text": "晚上在日记里反思白天会上的发言，发现自己打断别人两次，有点不好意思。",
+      "category": "自我成长",
+      "subcategory": "反思",
+      "tags": [
+        "反思"
+      ],
+      "status": "已完成",
+      "id": "K074",
+      "group": "反思",
+      "split": "holdout"
+    },
+    {
+      "text": "练习情绪管理快一周了，今天在发火前先停了三秒，只成功这一次。",
+      "category": "自我成长",
+      "subcategory": "习惯",
+      "tags": [
+        "情绪管理"
+      ],
+      "status": "部分完成",
+      "id": "K075",
+      "group": "习惯",
+      "split": "holdout"
+    },
+    {
+      "text": "昨天把接口联调的收尾清单发给了合作方，项目交付时间暂定下周五，今天只等对方确认。",
+      "category": "工作事业",
+      "subcategory": "项目推进",
+      "tags": [
+        "项目交付"
+      ],
+      "status": "部分完成",
+      "id": "K076",
+      "group": "项目推进",
+      "split": "holdout"
+    },
+    {
+      "text": "明天的季度工作汇报 PPT 页码还没排，今晚只打算把提纲发给组长，剩下的明早补。",
+      "category": "工作事业",
+      "subcategory": "项目推进",
+      "tags": [
+        "工作汇报"
+      ],
+      "status": "计划",
+      "id": "K077",
+      "group": "项目推进",
+      "split": "holdout"
+    },
+    {
+      "text": "上周的面试聊了四十分钟，反馈还没来，先把简历里的项目描述改一版。",
+      "category": "工作事业",
+      "subcategory": "职业发展",
+      "tags": [
+        "面试"
+      ],
+      "status": "待确认",
+      "id": "K078",
+      "group": "职业发展",
+      "split": "debug"
+    },
+    {
+      "text": "周末把职业规划草稿列了三条路径，还没定，明天找前辈聊半小时再删减。",
+      "category": "工作事业",
+      "subcategory": "职业发展",
+      "tags": [
+        "职业规划"
+      ],
+      "status": "已完成",
+      "id": "K079",
+      "group": "职业发展",
+      "split": "debug"
+    },
+    {
+      "text": "备考的网课还剩六节，昨晚看完两节，今晚打算把配套习题做完。",
+      "category": "学习成长",
+      "subcategory": "考试学习",
+      "tags": [
+        "备考"
+      ],
+      "status": "部分完成",
+      "id": "K080",
+      "group": "考试学习",
+      "split": "debug"
+    },
+    {
+      "text": "刷题 App 连续打卡十一天，错题本积到四十七道，明天想专门清一遍函数部分。",
+      "category": "学习成长",
+      "subcategory": "考试学习",
+      "tags": [
+        "刷题"
+      ],
+      "status": "已完成",
+      "id": "K081",
+      "group": "考试学习",
+      "split": "debug"
+    },
+    {
+      "text": "那本讲城市散步的散文集读到第三篇，读书笔记只写了两段，周末想补完整章。",
+      "category": "学习成长",
+      "subcategory": "阅读",
+      "tags": [
+        "读书笔记"
+      ],
+      "status": "部分完成",
+      "id": "K082",
+      "group": "阅读",
+      "split": "holdout"
+    },
+    {
+      "text": "昨晚把那本短篇集最后一章读完，读书笔记也整理好了，周末再挑下一本。",
+      "category": "学习成长",
+      "subcategory": "阅读",
+      "tags": [
+        "读书笔记"
+      ],
+      "status": "已完成",
+      "id": "K083",
+      "group": "阅读",
+      "split": "holdout"
+    },
+    {
+      "text": "早上跑步五公里，配速比上周快了一点，膝盖发紧，明天换成游泳放松。",
+      "category": "健康运动",
+      "subcategory": "运动",
+      "tags": [
+        "跑步",
+        "游泳"
+      ],
+      "status": "已完成",
+      "id": "K084",
+      "group": "运动",
+      "split": "holdout"
+    },
+    {
+      "text": "周三游泳一千米，中途歇了两回，教练说换气节奏还得练，下周约一次健身课。",
+      "category": "健康运动",
+      "subcategory": "运动",
+      "tags": [
+        "游泳",
+        "健身"
+      ],
+      "status": "已完成",
+      "id": "K085",
+      "group": "运动",
+      "split": "holdout"
+    },
+    {
+      "text": "体检报告出来了，血脂略高，医生让少吃夜宵，三个月后复查，先记在日历上。",
+      "category": "健康运动",
+      "subcategory": "健康管理",
+      "tags": [
+        "体检"
+      ],
+      "status": "已完成",
+      "id": "K086",
+      "group": "健康管理",
+      "split": "holdout"
+    },
+    {
+      "text": "周六下午陪伴爸妈去河边走了四十分钟，没聊工作，只说了些菜价和邻居的事。",
+      "category": "人际关系",
+      "subcategory": "家庭",
+      "tags": [
+        "陪伴"
+      ],
+      "status": "已完成",
+      "id": "K087",
+      "group": "家庭",
+      "split": "debug"
+    },
+    {
+      "text": "周日家庭聚餐定在小区门口那家面馆，我负责订位，菜单等大家到了再点。",
+      "category": "人际关系",
+      "subcategory": "家庭",
+      "tags": [
+        "家庭聚餐"
+      ],
+      "status": "计划",
+      "id": "K088",
+      "group": "家庭",
+      "split": "debug"
+    },
+    {
+      "text": "朋友聚会改到月底，场地还没定，我先在群里问了一圈人数，等回复。",
+      "category": "人际关系",
+      "subcategory": "朋友",
+      "tags": [
+        "朋友聚会"
+      ],
+      "status": "部分完成",
+      "id": "K089",
+      "group": "朋友",
+      "split": "holdout"
+    },
+    {
+      "text": "这个月工资到账先转了两千到存款账户，剩下的留作房租和吃饭，月底再看。",
+      "category": "财务管理",
+      "subcategory": "储蓄",
+      "tags": [
+        "存款"
+      ],
+      "status": "已完成",
+      "id": "K090",
+      "group": "储蓄",
+      "split": "holdout"
+    },
+    {
+      "text": "年终奖还没发，打算到账后先转一部分进储蓄账户，剩下的留着过年，具体比例再跟家里商量。",
+      "category": "财务管理",
+      "subcategory": "储蓄",
+      "tags": [
+        "储蓄"
+      ],
+      "status": "计划",
+      "id": "K091",
+      "group": "储蓄",
+      "split": "holdout"
+    },
+    {
+      "text": "记账记到第十九天，发现外卖花得最多，下个月预算先砍掉三百。",
+      "category": "财务管理",
+      "subcategory": "消费",
+      "tags": [
+        "记账",
+        "预算"
+      ],
+      "status": "部分完成",
+      "id": "K092",
+      "group": "消费",
+      "split": "holdout"
+    },
+    {
+      "text": "短篇的开头重写了三遍，写作卡在第二幕，今晚只打算列个场景清单。",
+      "category": "兴趣创造",
+      "subcategory": "创作",
+      "tags": [
+        "写作"
+      ],
+      "status": "部分完成",
+      "id": "K093",
+      "group": "创作",
+      "split": "debug"
+    },
+    {
+      "text": "上周拍的街景选到第九张就卡住了，摄影群里约好周六外拍，机位和路线还没定。",
+      "category": "兴趣创造",
+      "subcategory": "创作",
+      "tags": [
+        "摄影"
+      ],
+      "status": "部分完成",
+      "id": "K094",
+      "group": "创作",
+      "split": "debug"
+    },
+    {
+      "text": "个人开发的小工具做到登录页，接口 mock 好了，这周先把注册流程跑通。",
+      "category": "兴趣创造",
+      "subcategory": "个人项目",
+      "tags": [
+        "个人开发"
+      ],
+      "status": "部分完成",
+      "id": "K095",
+      "group": "个人项目",
+      "split": "holdout"
+    },
+    {
+      "text": "周六把厨房彻底擦了一遍，油烟机滤网泡了半小时，整理完台面还剩阳台没弄。",
+      "category": "生活改善",
+      "subcategory": "家务",
+      "tags": [
+        "整理"
+      ],
+      "status": "部分完成",
+      "id": "K096",
+      "group": "家务",
+      "split": "holdout"
+    },
+    {
+      "text": "阳台那盆绿植换了土，叶子还是发黄，周末请师傅来看看是不是根的问题。",
+      "category": "生活改善",
+      "subcategory": "居住",
+      "tags": [
+        "绿植"
+      ],
+      "status": "部分完成",
+      "id": "K097",
+      "group": "居住",
+      "split": "holdout"
+    },
+    {
+      "text": "早起打卡到第十二天，闹钟提前了二十分钟，晚上还是忍不住刷手机。",
+      "category": "自我成长",
+      "subcategory": "习惯",
+      "tags": [
+        "早起"
+      ],
+      "status": "部分完成",
+      "id": "K098",
+      "group": "习惯",
+      "split": "holdout"
+    },
+    {
+      "text": "睡前冥想十分钟坚持了一周，走神还是有，打算跟着音频练到月底再看效果。",
+      "category": "自我成长",
+      "subcategory": "习惯",
+      "tags": [
+        "冥想"
+      ],
+      "status": "部分完成",
+      "id": "K099",
+      "group": "习惯",
+      "split": "holdout"
+    },
+    {
+      "text": "周五复盘这周的拖延，反思写了两页，发现多半是会议挤掉了整块时间，下周先砍两个会。",
+      "category": "自我成长",
+      "subcategory": "反思",
+      "tags": [
+        "反思"
+      ],
+      "status": "已完成",
+      "id": "K100",
+      "group": "反思",
+      "split": "holdout"
+    }
+  ]
+}

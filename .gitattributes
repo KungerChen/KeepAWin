@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.webp binary
+# The benchmark verifies the original UTF-8 bytes, including line endings.
+/tests/fixtures/achievement-100.json -text whitespace=cr-at-eol

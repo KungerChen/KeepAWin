@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>KeepAWin</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/widget.css" />
+    <script src="/widget.js" defer></script>
+  </head>
+  <body>
+    <main class="w" id="w" aria-busy="true">
+      <span class="w-margin" aria-hidden="true"></span>
+      <span class="w-ribbon" id="w-ribbon" aria-hidden="true"></span>
+
+      <header class="w-head">
+        <p class="w-date">
+          <span class="w-day" id="w-day">··</span>
+          <span class="w-date-meta">
+            <span id="w-month"></span>
+            <span id="w-week"></span>
+          </span>
+        </p>
+        <p class="w-count">
+          <span class="w-num" id="w-num">–</span>
+          <span class="w-count-label" data-i18n="acWidgetCountLabel"></span>
+        </p>
+      </header>
+
+      <span class="w-chip" id="w-demo" data-i18n="acWidgetDemo" hidden></span>
+
+      <form class="w-form" id="w-form" novalidate>
+        <label class="sr-only" for="w-text" data-i18n="acWidgetTextLabel"></label>
+        <textarea id="w-text" class="w-text" data-i18n-placeholder="acWidgetPlaceholder" disabled></textarea>
+
+        <div class="w-status" role="status" aria-live="polite">
+          <span id="w-status-text"></span>
+          <button type="button" class="w-link" id="w-again" hidden></button>
+        </div>
+
+        <div class="w-foot">
+          <button type="button" class="w-link" id="w-app" data-i18n="acWidgetOpenApp"></button>
+          <span class="w-spacer"></span>
+          <span class="w-keys" aria-hidden="true"><kbd>Ctrl</kbd>+<kbd>Enter</kbd></span>
+          <button type="submit" class="w-btn" id="w-submit" aria-keyshortcuts="Control+Enter" disabled>
+            <span class="w-spin" aria-hidden="true"></span>
+            <span id="w-submit-label" data-i18n="acWidgetSubmit"></span>
+          </button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>

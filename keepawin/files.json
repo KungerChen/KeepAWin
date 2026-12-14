@@ -1,0 +1,38 @@
+{
+  "Qwen3.5-9B-Q5_K_M.gguf": {
+    "sha256": "dc2a39aef291f91a9116ad214058da0d86eb648743a124bd8c333787c4b9c91c",
+    "bytes": 6577841376,
+    "repository": "unsloth/Qwen3.5-9B-GGUF",
+    "source": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/tree/3885219b6810b007914f3a7950a8d1b469d598a5",
+    "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+    "quant": "Q5_K_M"
+  },
+  "Qwen4-35B-A3B-Ora-2.6bpw-00001-of-00002.gguf": {
+    "sha256": "76d60580d7a213024e579e729b12a2d9405ed359b08aa3073ef8094617738558",
+    "bytes": 11868602656,
+    "repository": "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
+    "source": "https://huggingface.co/oracomputing/Qwen4-35B-A3B-Ora-GGUF/tree/9ec7eff2ded6ad0ed4b62ed43c0de63f1065e07b",
+    "revision": "9ec7eff2ded6ad0ed4b62ed43c0de63f1065e07b",
+    "quant": "2.6bpw"
+  },
+  "Qwen4-35B-A3B-Ora-2.6bpw-00002-of-00002.gguf": {
+    "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+    "bytes": 11520258240,
+    "repository": "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
+    "source": "https://huggingface.co/oracomputing/Qwen4-35B-A3B-Ora-GGUF/tree/9ec7eff2ded6ad0ed4b62ed43c0de63f1065e07b",
+    "revision": "9ec7eff2ded6ad0ed4b62ed43c0de63f1065e07b",
+    "quant": "2.6bpw"
+  },
+  "cudart-llama-bin-win-cuda-12.4-x64.zip": {
+    "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+    "bytes": 391443627,
+    "source": "https://github.com/ggml-org/llama.cpp/releases/download/b13171/cudart-llama-bin-win-cuda-12.4-x64.zip",
+    "revision": "b13171"
+  },
+  "llama-b13171-bin-win-cuda-12.4-x64.zip": {
+    "sha256": "eeb76673d161f9711eccc069628d922ed2e21447f9204908a8b51c48bf07207b",
+    "bytes": 377856069,
+    "source": "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-win-cuda-12.4-x64.zip",
+    "revision": "b13171"
+  }
+}

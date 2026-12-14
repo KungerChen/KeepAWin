@@ -1,0 +1,1651 @@
+{
+  "plan": {
+    "frozen_at": "2026-12-14T00:39:48.131786+00:00",
+    "order": "ABABAB",
+    "panel": [
+      "K001",
+      "K009",
+      "K015",
+      "K027",
+      "K058",
+      "K059",
+      "K077",
+      "K008"
+    ],
+    "dataset_sha256": "6af0f3365ce616b52f0767188578008f096e95ceefc69f59d5101ac7a4a82dbd",
+    "previous": "labels-100-release.json",
+    "prior_holdout_status": "57/70",
+    "prior_cold_s": 3.595,
+    "regression_failures": [
+      "K015",
+      "K027",
+      "K058",
+      "K059",
+      "K077"
+    ],
+    "debug_used": false,
+    "scope": "previously observed synthetic regression subset",
+    "configs": {
+      "A": {
+        "model": "9b",
+        "thinking": "off",
+        "context": 4096,
+        "gpu_layers": 99,
+        "cpu_moe": 0,
+        "threads": 6,
+        "batch": 256,
+        "flash": "auto",
+        "idle_seconds": 90,
+        "timeout": 120,
+        "prompt": "v2",
+        "tags": [
+          "项目交付",
+          "工作汇报",
+          "职业规划",
+          "面试",
+          "备考",
+          "刷题",
+          "阅读",
+          "读书笔记",
+          "跑步",
+          "游泳",
+          "健身",
+          "体检",
+          "睡眠",
+          "陪伴",
+          "家庭聚餐",
+          "朋友聚会",
+          "存款",
+          "储蓄",
+          "记账",
+          "预算",
+          "绘画",
+          "写作",
+          "摄影",
+          "个人开发",
+          "手工",
+          "家务",
+          "整理",
+          "维修",
+          "绿植",
+          "早起",
+          "冥想",
+          "反思",
+          "情绪管理"
+        ],
+        "max_tokens": 512
+      },
+      "B": {
+        "model": "9b",
+        "thinking": "off",
+        "context": 4096,
+        "gpu_layers": 99,
+        "cpu_moe": 0,
+        "threads": 6,
+        "batch": 512,
+        "flash": "auto",
+        "idle_seconds": 90,
+        "timeout": 120.0,
+        "prompt": "v2",
+        "tags": [
+          "项目交付",
+          "工作汇报",
+          "职业规划",
+          "面试",
+          "备考",
+          "刷题",
+          "阅读",
+          "读书笔记",
+          "跑步",
+          "游泳",
+          "健身",
+          "体检",
+          "睡眠",
+          "陪伴",
+          "家庭聚餐",
+          "朋友聚会",
+          "存款",
+          "储蓄",
+          "记账",
+          "预算",
+          "绘画",
+          "写作",
+          "摄影",
+          "个人开发",
+          "手工",
+          "家务",
+          "整理",
+          "维修",
+          "绿植",
+          "早起",
+          "冥想",
+          "反思",
+          "情绪管理"
+        ],
+        "max_tokens": 512
+      }
+    },
+    "model": {
+      "sha256": "dc2a39aef291f91a9116ad214058da0d86eb648743a124bd8c333787c4b9c91c",
+      "bytes": 6577841376,
+      "repository": "unsloth/Qwen3.5-9B-GGUF",
+      "source": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/tree/3885219b6810b007914f3a7950a8d1b469d598a5",
+      "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+      "quant": "Q5_K_M"
+    },
+    "license_metadata": "apache-2.0",
+    "engine": "b13171",
+    "tools": {
+      "llama-server": true,
+      "llama-imatrix": true,
+      "llama-quantize": true,
+      "ollama": false,
+      "lms": false,
+      "strata": false
+    },
+    "source_check": "checks.verify_files",
+    "expected": "larger prefill batch lowers latency to first validated response",
+    "goals": {
+      "median_cold_gain": 0.1,
+      "pairs_faster": 2,
+      "status_net_min": 0,
+      "category_net_min": 0,
+      "tag_f1_delta_min": 0,
+      "plan_as_done": 0,
+      "failed": 0,
+      "peak_vram_delta_mb_max": 512,
+      "max_warm_regression": 0.1
+    },
+    "budget": {
+      "seconds": 540,
+      "concurrency": 1,
+      "trials": 6,
+      "entries_per_trial": 8,
+      "summaries_per_trial": 1,
+      "download_bytes": 0,
+      "cost": 0,
+      "new_weights_bytes": 0,
+      "reports_mb_max": 10,
+      "preflight": {
+        "ram_free_mb": 2048,
+        "vram_free_mb": 8064
+      }
+    },
+    "stop": [
+      "time_limit",
+      "foreign_server",
+      "unreleased_process",
+      "storage_limit"
+    ],
+    "adoption": "none: requires full section 06 and user acceptance"
+  },
+  "blind": {
+    "pairs": [
+      {
+        "pair": 1,
+        "left": [
+          {
+            "id": "0",
+            "quote": "完成季度项目工作汇报，并提交全部项目交付材料。"
+          },
+          {
+            "id": "2",
+            "quote": "用记账软件记录本月全部支出，并制定下月预算。"
+          }
+        ],
+        "right": [
+          {
+            "id": "0",
+            "quote": "完成季度项目工作汇报，并提交全部项目交付材料。"
+          },
+          {
+            "id": "2",
+            "quote": "用记账软件记录本月全部支出，并制定下月预算。"
+          }
+        ]
+      },
+      {
+        "pair": 2,
+        "left": [
+          {
+            "id": "0",
+            "quote": "完成季度项目工作汇报，并提交全部项目交付材料。"
+          },
+          {
+            "id": "2",
+            "quote": "用记账软件记录本月全部支出，并制定下月预算。"
+          }
+        ],
+        "right": [
+          {
+            "id": "0",
+            "quote": "完成季度项目工作汇报，并提交全部项目交付材料。"
+          },
+          {
+            "id": "2",
+            "quote": "用记账软件记录本月全部支出，并制定下月预算。"
+          }
+        ]
+      },
+      {
+        "pair": 3,
+        "left": [
+          {
+            "id": "0",
+            "quote": "完成季度项目工作汇报，并提交全部项目交付材料。"
+          },
+          {
+            "id": "2",
+            "quote": "用记账软件记录本月全部支出，并制定下月预算。"
+          }
+        ],
+        "right": [
+          {
+            "id": "0",
+            "quote": "完成季度项目工作汇报，并提交全部项目交付材料。"
+          },
+          {
+            "id": "2",
+            "quote": "用记账软件记录本月全部支出，并制定下月预算。"
+          }
+        ]
+      }
+    ],
+    "manual_preference": null
+  },
+  "trial-1": {
+    "ram_min_free_mb": 2903,
+    "ram_peak_used_mb": 29699,
+    "vram_peak_used_mb": 10749,
+    "blocked": null,
+    "cold_s": 5.169,
+    "warm_median_s": 1.245,
+    "unload_s": 0.112,
+    "summary": {
+      "error": null
+    },
+    "metrics": {
+      "n": 8,
+      "scores": {
+        "category": {
+          "correct": 8,
+          "graded": 8
+        },
+        "subcategory": {
+          "correct": 8,
+          "graded": 8
+        },
+        "status": {
+          "correct": 3,
+          "graded": 8
+        },
+        "title": {
+          "correct": 0,
+          "graded": 0
+        },
+        "value": {
+          "correct": 0,
+          "graded": 0
+        }
+      },
+      "tag_micro_f1": 0.9090909090909091,
+      "plan_as_done": 0,
+      "first_format_ok": 8,
+      "first_format_rate": 1.0,
+      "first_invalid_evidence": 0,
+      "first_attempts": 8,
+      "first_success": 8,
+      "first_format_errors": 0,
+      "first_status_conflicts": 0,
+      "recovered": 0,
+      "failed": 0,
+      "skipped": 0
+    },
+    "rows": [
+      {
+        "index": 0,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": true
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 2,
+        "tag_den": 4
+      },
+      {
+        "index": 1,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 2,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 2,
+        "tag_den": 4
+      },
+      {
+        "index": 3,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 3
+      },
+      {
+        "index": 4,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 3
+      },
+      {
+        "index": 5,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 6,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 7,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      }
+    ],
+    "label": "A",
+    "start": "2026-12-14T00:39:48.169838+00:00",
+    "end": "2026-12-14T00:40:03.563585+00:00",
+    "panel": [
+      "K001",
+      "K009",
+      "K015",
+      "K027",
+      "K058",
+      "K059",
+      "K077",
+      "K008"
+    ],
+    "plan_digest": "c6f695a79a629aaec6aca374f526395024976150e73eaba32bf2328661a41427",
+    "answers": [
+      {
+        "title": "季度项目汇报与交付",
+        "category": "工作事业",
+        "subcategory": "项目推进",
+        "tags": [
+          "项目交付",
+          "工作汇报"
+        ],
+        "status": "已完成",
+        "kind": "提交季度项目汇报及交付材料",
+        "value": "完成季度项目工作汇报并提交全部项目交付材料",
+        "uncertainty": "",
+        "evidence": "完成季度项目工作汇报，并提交全部项目交付材料。"
+      }
+    ],
+    "quotes": [
+      {
+        "id": "0",
+        "quote": "完成季度项目工作汇报，并提交全部项目交付材料。"
+      },
+      {
+        "id": "2",
+        "quote": "用记账软件记录本月全部支出，并制定下月预算。"
+      }
+    ],
+    "released": true
+  },
+  "trial-2": {
+    "ram_min_free_mb": 3014,
+    "ram_peak_used_mb": 29588,
+    "vram_peak_used_mb": 10804,
+    "blocked": null,
+    "cold_s": 5.043,
+    "warm_median_s": 1.222,
+    "unload_s": 0.113,
+    "summary": {
+      "error": null
+    },
+    "metrics": {
+      "n": 8,
+      "scores": {
+        "category": {
+          "correct": 8,
+          "graded": 8
+        },
+        "subcategory": {
+          "correct": 8,
+          "graded": 8
+        },
+        "status": {
+          "correct": 3,
+          "graded": 8
+        },
+        "title": {
+          "correct": 0,
+          "graded": 0
+        },
+        "value": {
+          "correct": 0,
+          "graded": 0
+        }
+      },
+      "tag_micro_f1": 0.9090909090909091,
+      "plan_as_done": 0,
+      "first_format_ok": 8,
+      "first_format_rate": 1.0,
+      "first_invalid_evidence": 0,
+      "first_attempts": 8,
+      "first_success": 8,
+      "first_format_errors": 0,
+      "first_status_conflicts": 0,
+      "recovered": 0,
+      "failed": 0,
+      "skipped": 0
+    },
+    "rows": [
+      {
+        "index": 0,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": true
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 2,
+        "tag_den": 4
+      },
+      {
+        "index": 1,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 2,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 2,
+        "tag_den": 4
+      },
+      {
+        "index": 3,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 3
+      },
+      {
+        "index": 4,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 3
+      },
+      {
+        "index": 5,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 6,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 7,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      }
+    ],
+    "label": "B",
+    "start": "2026-12-14T00:40:03.569270+00:00",
+    "end": "2026-12-14T00:40:17.844438+00:00",
+    "panel": [
+      "K001",
+      "K009",
+      "K015",
+      "K027",
+      "K058",
+      "K059",
+      "K077",
+      "K008"
+    ],
+    "plan_digest": "c6f695a79a629aaec6aca374f526395024976150e73eaba32bf2328661a41427",
+    "answers": [
+      {
+        "title": "季度项目汇报与交付",
+        "category": "工作事业",
+        "subcategory": "项目推进",
+        "tags": [
+          "项目交付",
+          "工作汇报"
+        ],
+        "status": "已完成",
+        "kind": "提交季度项目汇报及交付材料",
+        "value": "完成季度项目工作汇报并提交全部项目交付材料",
+        "uncertainty": "",
+        "evidence": "完成季度项目工作汇报，并提交全部项目交付材料。"
+      }
+    ],
+    "quotes": [
+      {
+        "id": "0",
+        "quote": "完成季度项目工作汇报，并提交全部项目交付材料。"
+      },
+      {
+        "id": "2",
+        "quote": "用记账软件记录本月全部支出，并制定下月预算。"
+      }
+    ],
+    "released": true
+  },
+  "trial-3": {
+    "ram_min_free_mb": 3069,
+    "ram_peak_used_mb": 29533,
+    "vram_peak_used_mb": 10749,
+    "blocked": null,
+    "cold_s": 4.886,
+    "warm_median_s": 1.218,
+    "unload_s": 0.11,
+    "summary": {
+      "error": null
+    },
+    "metrics": {
+      "n": 8,
+      "scores": {
+        "category": {
+          "correct": 8,
+          "graded": 8
+        },
+        "subcategory": {
+          "correct": 8,
+          "graded": 8
+        },
+        "status": {
+          "correct": 3,
+          "graded": 8
+        },
+        "title": {
+          "correct": 0,
+          "graded": 0
+        },
+        "value": {
+          "correct": 0,
+          "graded": 0
+        }
+      },
+      "tag_micro_f1": 0.9090909090909091,
+      "plan_as_done": 0,
+      "first_format_ok": 8,
+      "first_format_rate": 1.0,
+      "first_invalid_evidence": 0,
+      "first_attempts": 8,
+      "first_success": 8,
+      "first_format_errors": 0,
+      "first_status_conflicts": 0,
+      "recovered": 0,
+      "failed": 0,
+      "skipped": 0
+    },
+    "rows": [
+      {
+        "index": 0,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": true
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 2,
+        "tag_den": 4
+      },
+      {
+        "index": 1,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 2,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 2,
+        "tag_den": 4
+      },
+      {
+        "index": 3,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 3
+      },
+      {
+        "index": 4,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 3
+      },
+      {
+        "index": 5,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 6,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 7,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      }
+    ],
+    "label": "A",
+    "start": "2026-12-14T00:40:17.849341+00:00",
+    "end": "2026-12-14T00:40:32.395073+00:00",
+    "panel": [
+      "K001",
+      "K009",
+      "K015",
+      "K027",
+      "K058",
+      "K059",
+      "K077",
+      "K008"
+    ],
+    "plan_digest": "c6f695a79a629aaec6aca374f526395024976150e73eaba32bf2328661a41427",
+    "answers": [
+      {
+        "title": "季度项目汇报与交付",
+        "category": "工作事业",
+        "subcategory": "项目推进",
+        "tags": [
+          "项目交付",
+          "工作汇报"
+        ],
+        "status": "已完成",
+        "kind": "提交季度项目汇报及交付材料",
+        "value": "完成季度项目工作汇报并提交全部项目交付材料",
+        "uncertainty": "",
+        "evidence": "完成季度项目工作汇报，并提交全部项目交付材料。"
+      }
+    ],
+    "quotes": [
+      {
+        "id": "0",
+        "quote": "完成季度项目工作汇报，并提交全部项目交付材料。"
+      },
+      {
+        "id": "2",
+        "quote": "用记账软件记录本月全部支出，并制定下月预算。"
+      }
+    ],
+    "released": true
+  },
+  "trial-4": {
+    "ram_min_free_mb": 3377,
+    "ram_peak_used_mb": 29225,
+    "vram_peak_used_mb": 10790,
+    "blocked": null,
+    "cold_s": 4.86,
+    "warm_median_s": 1.199,
+    "unload_s": 0.106,
+    "summary": {
+      "error": null
+    },
+    "metrics": {
+      "n": 8,
+      "scores": {
+        "category": {
+          "correct": 8,
+          "graded": 8
+        },
+        "subcategory": {
+          "correct": 8,
+          "graded": 8
+        },
+        "status": {
+          "correct": 3,
+          "graded": 8
+        },
+        "title": {
+          "correct": 0,
+          "graded": 0
+        },
+        "value": {
+          "correct": 0,
+          "graded": 0
+        }
+      },
+      "tag_micro_f1": 0.9090909090909091,
+      "plan_as_done": 0,
+      "first_format_ok": 8,
+      "first_format_rate": 1.0,
+      "first_invalid_evidence": 0,
+      "first_attempts": 8,
+      "first_success": 8,
+      "first_format_errors": 0,
+      "first_status_conflicts": 0,
+      "recovered": 0,
+      "failed": 0,
+      "skipped": 0
+    },
+    "rows": [
+      {
+        "index": 0,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": true
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 2,
+        "tag_den": 4
+      },
+      {
+        "index": 1,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 2,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 2,
+        "tag_den": 4
+      },
+      {
+        "index": 3,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 3
+      },
+      {
+        "index": 4,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 3
+      },
+      {
+        "index": 5,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 6,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 7,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      }
+    ],
+    "label": "B",
+    "start": "2026-12-14T00:40:32.399789+00:00",
+    "end": "2026-12-14T00:40:46.828106+00:00",
+    "panel": [
+      "K001",
+      "K009",
+      "K015",
+      "K027",
+      "K058",
+      "K059",
+      "K077",
+      "K008"
+    ],
+    "plan_digest": "c6f695a79a629aaec6aca374f526395024976150e73eaba32bf2328661a41427",
+    "answers": [
+      {
+        "title": "季度项目汇报与交付",
+        "category": "工作事业",
+        "subcategory": "项目推进",
+        "tags": [
+          "项目交付",
+          "工作汇报"
+        ],
+        "status": "已完成",
+        "kind": "提交季度项目汇报及交付材料",
+        "value": "完成季度项目工作汇报并提交全部项目交付材料",
+        "uncertainty": "",
+        "evidence": "完成季度项目工作汇报，并提交全部项目交付材料。"
+      }
+    ],
+    "quotes": [
+      {
+        "id": "0",
+        "quote": "完成季度项目工作汇报，并提交全部项目交付材料。"
+      },
+      {
+        "id": "2",
+        "quote": "用记账软件记录本月全部支出，并制定下月预算。"
+      }
+    ],
+    "released": true
+  },
+  "trial-5": {
+    "ram_min_free_mb": 3334,
+    "ram_peak_used_mb": 29268,
+    "vram_peak_used_mb": 10749,
+    "blocked": null,
+    "cold_s": 5.296,
+    "warm_median_s": 1.244,
+    "unload_s": 0.1,
+    "summary": {
+      "error": null
+    },
+    "metrics": {
+      "n": 8,
+      "scores": {
+        "category": {
+          "correct": 8,
+          "graded": 8
+        },
+        "subcategory": {
+          "correct": 8,
+          "graded": 8
+        },
+        "status": {
+          "correct": 3,
+          "graded": 8
+        },
+        "title": {
+          "correct": 0,
+          "graded": 0
+        },
+        "value": {
+          "correct": 0,
+          "graded": 0
+        }
+      },
+      "tag_micro_f1": 0.9090909090909091,
+      "plan_as_done": 0,
+      "first_format_ok": 8,
+      "first_format_rate": 1.0,
+      "first_invalid_evidence": 0,
+      "first_attempts": 8,
+      "first_success": 8,
+      "first_format_errors": 0,
+      "first_status_conflicts": 0,
+      "recovered": 0,
+      "failed": 0,
+      "skipped": 0
+    },
+    "rows": [
+      {
+        "index": 0,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": true
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 2,
+        "tag_den": 4
+      },
+      {
+        "index": 1,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 2,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 2,
+        "tag_den": 4
+      },
+      {
+        "index": 3,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 3
+      },
+      {
+        "index": 4,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 3
+      },
+      {
+        "index": 5,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 6,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 7,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      }
+    ],
+    "label": "A",
+    "start": "2026-12-14T00:40:46.833234+00:00",
+    "end": "2026-12-14T00:41:01.908959+00:00",
+    "panel": [
+      "K001",
+      "K009",
+      "K015",
+      "K027",
+      "K058",
+      "K059",
+      "K077",
+      "K008"
+    ],
+    "plan_digest": "c6f695a79a629aaec6aca374f526395024976150e73eaba32bf2328661a41427",
+    "answers": [
+      {
+        "title": "季度项目汇报与交付",
+        "category": "工作事业",
+        "subcategory": "项目推进",
+        "tags": [
+          "项目交付",
+          "工作汇报"
+        ],
+        "status": "已完成",
+        "kind": "提交季度项目汇报及交付材料",
+        "value": "完成季度项目工作汇报并提交全部项目交付材料",
+        "uncertainty": "",
+        "evidence": "完成季度项目工作汇报，并提交全部项目交付材料。"
+      }
+    ],
+    "quotes": [
+      {
+        "id": "0",
+        "quote": "完成季度项目工作汇报，并提交全部项目交付材料。"
+      },
+      {
+        "id": "2",
+        "quote": "用记账软件记录本月全部支出，并制定下月预算。"
+      }
+    ],
+    "released": true
+  },
+  "trial-6": {
+    "ram_min_free_mb": 3345,
+    "ram_peak_used_mb": 29257,
+    "vram_peak_used_mb": 10801,
+    "blocked": null,
+    "cold_s": 5.344,
+    "warm_median_s": 1.237,
+    "unload_s": 0.11,
+    "summary": {
+      "error": null
+    },
+    "metrics": {
+      "n": 8,
+      "scores": {
+        "category": {
+          "correct": 8,
+          "graded": 8
+        },
+        "subcategory": {
+          "correct": 8,
+          "graded": 8
+        },
+        "status": {
+          "correct": 3,
+          "graded": 8
+        },
+        "title": {
+          "correct": 0,
+          "graded": 0
+        },
+        "value": {
+          "correct": 0,
+          "graded": 0
+        }
+      },
+      "tag_micro_f1": 0.9090909090909091,
+      "plan_as_done": 0,
+      "first_format_ok": 8,
+      "first_format_rate": 1.0,
+      "first_invalid_evidence": 0,
+      "first_attempts": 8,
+      "first_success": 8,
+      "first_format_errors": 0,
+      "first_status_conflicts": 0,
+      "recovered": 0,
+      "failed": 0,
+      "skipped": 0
+    },
+    "rows": [
+      {
+        "index": 0,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": true
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 2,
+        "tag_den": 4
+      },
+      {
+        "index": 1,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 2,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 2,
+        "tag_den": 4
+      },
+      {
+        "index": 3,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 3
+      },
+      {
+        "index": 4,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 3
+      },
+      {
+        "index": 5,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 6,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": false,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      },
+      {
+        "index": 7,
+        "split": "holdout",
+        "attempts": [
+          {
+            "cold": false
+          }
+        ],
+        "ok": true,
+        "category": true,
+        "subcategory": true,
+        "status": true,
+        "plan_as_done": false,
+        "tag_tp": 1,
+        "tag_den": 2
+      }
+    ],
+    "label": "B",
+    "start": "2026-12-14T00:41:01.913905+00:00",
+    "end": "2026-12-14T00:41:17.392922+00:00",
+    "panel": [
+      "K001",
+      "K009",
+      "K015",
+      "K027",
+      "K058",
+      "K059",
+      "K077",
+      "K008"
+    ],
+    "plan_digest": "c6f695a79a629aaec6aca374f526395024976150e73eaba32bf2328661a41427",
+    "answers": [
+      {
+        "title": "季度项目汇报与交付",
+        "category": "工作事业",
+        "subcategory": "项目推进",
+        "tags": [
+          "项目交付",
+          "工作汇报"
+        ],
+        "status": "已完成",
+        "kind": "提交季度项目汇报及交付材料",
+        "value": "完成季度项目工作汇报并提交全部项目交付材料",
+        "uncertainty": "",
+        "evidence": "完成季度项目工作汇报，并提交全部项目交付材料。"
+      }
+    ],
+    "quotes": [
+      {
+        "id": "0",
+        "quote": "完成季度项目工作汇报，并提交全部项目交付材料。"
+      },
+      {
+        "id": "2",
+        "quote": "用记账软件记录本月全部支出，并制定下月预算。"
+      }
+    ],
+    "released": true
+  },
+  "comparison": {
+    "adopt": false,
+    "reasons": [
+      "full_section_06_not_run",
+      "manual_blind_review_pending",
+      "cold"
+    ],
+    "A": {
+      "cold_s": 5.169,
+      "warm_s": 1.244,
+      "peak_vram_mb": 10749,
+      "peak_ram_mb": 29699,
+      "min_ram_free_mb": 2903,
+      "unload_s": 0.11,
+      "tag_f1": 0.9090909090909091,
+      "status": [
+        3,
+        3,
+        3
+      ],
+      "category": [
+        8,
+        8,
+        8
+      ],
+      "plans_as_done": 0
+    },
+    "B": {
+      "cold_s": 5.043,
+      "warm_s": 1.222,
+      "peak_vram_mb": 10804,
+      "peak_ram_mb": 29588,
+      "min_ram_free_mb": 3014,
+      "unload_s": 0.11,
+      "tag_f1": 0.9090909090909091,
+      "status": [
+        3,
+        3,
+        3
+      ],
+      "category": [
+        8,
+        8,
+        8
+      ],
+      "plans_as_done": 0
+    },
+    "median_cold_gain": 0.0243760882182239,
+    "faster_pairs": 2,
+    "status": {
+      "fixes": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "category": {
+      "fixes": 0,
+      "regressions": 0,
+      "net": 0
+    },
+    "checks": {
+      "cold": false,
+      "faster": true,
+      "status": true,
+      "category": true,
+      "tag_f1": true,
+      "plan": true,
+      "vram": true,
+      "warm": true
+    },
+    "summary_equal": [
+      true,
+      true,
+      true
+    ]
+  }
+}

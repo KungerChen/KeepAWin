@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "KeepAWin · 拾成",
+  "short_name": "拾成",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ece6d9",
+  "theme_color": "#f4efe4",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
